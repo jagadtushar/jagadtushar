@@ -28,7 +28,7 @@ class CyberSecLearner:
     def __init__(self):
         self.name        = "Tushar Jagad"
         self.role        = "Aspiring Cybersecurity Professional"
-        self.location    = "India 🇮🇳"
+        self.location    = "Surat, Gujarat, India 🇮🇳"
         self.status      = "Currently learning & building..."
 
     def current_focus(self):
