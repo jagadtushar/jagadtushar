@@ -94,7 +94,7 @@ VERSION CONTROL:
 ## 📫 Connect With Me
 
 ```bash
-$ whois [your-name]
+$ whois Tushar Jagad
 
   LinkedIn  →  linkedin.com/in/jagadtushar
   GitHub    →  github.com/jagadtushar
